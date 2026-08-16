@@ -22,7 +22,7 @@ const Dashboard = () => {
     {id: 3,title: "Employees",description: "Manage staff salary distribution",icon: Users,path: "/employees",color: "purple"},
     {id: 4,title: "Expenses",description: "Track business expenses and budgets",icon: IndianRupee,path: "/expenses",color: "orange"},
     {id: 5,title: "Reports",description: "Generate business insights and reports",icon: ChartArea,path: "/reports",color: "teal"},
-    {id: 6,title: "Logout",description: "Exit Petrol Bunk Management System?",icon: LogOut,action: handleLogout,color: "red"},
+    {id: 6,title: "Logout",description: "Exit Maa Shanti Filling Station?",icon: LogOut,action: handleLogout,color: "red"},
   ];
   
   //Custom CSS
@@ -59,7 +59,7 @@ const Dashboard = () => {
       <main className="flex flex-col w-full max-w-6xl p-6 mx-auto">
         <div className="flex-1 p-3 ml-16 overflow-auto transition-all duration-300 bg-transparent">
           <h1 className="self-start mb-10 text-4xl font-black leading-tight tracking-tight text-transparent bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 bg-clip-text animate-gradient-flow drop-shadow-[0_0_15px_rgba(147,51,234,0.3)]">
-            <Typewriter words={["Welcome to Petrol Bunk Management System!"]} typeSpeed={32} />
+            <Typewriter words={["Welcome to Maa Shanti Filling Station!"]} typeSpeed={32} />
           </h1>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {cards.map((card) => (

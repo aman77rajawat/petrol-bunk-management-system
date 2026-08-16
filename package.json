@@ -1,7 +1,7 @@
 {
-  "name": "petrol-bunk-management-system",
+  "name": "maa_shanti_fillingstation",
   "version": "1.0.0",
-  "description": "A management system for petrol bunk operations.",
+  "description": "A management system for Maa Shanti Filling Station.",
   "type": "module",
   "main": "backend/index.js",
   "scripts": {

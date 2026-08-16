@@ -78,7 +78,7 @@ const Sidebar = ({ updateSidebarState }) => {
       <div className="relative flex items-center justify-between p-4 overflow-hidden border-b border-gray-700/50">
         {/* Brand Title */}
         <div className={`overflow-hidden whitespace-nowrap transition-all duration-300 ease-in-out ${isExpanded ? "w-40 opacity-100" : "w-0 opacity-0"}`}>
-          <h2 className="text-xl font-bold text-white">Petrol Bunk MS</h2>
+          <h2 className="text-xl font-bold text-white">Maa Shanti Filling Station</h2>
         </div>
 
         {/* Toggle Sidebar Button */}

@@ -1,3 +1,122 @@
+# Petrol Bunk Management System
+
+A full-stack petrol pump (fuel station) management system — includes backend APIs, an admin/frontend dashboard, inventory, sales, expense tracking, employee management, and reports.
+
+## Key Features
+
+- Inventory management (fuel & non-fuel items)
+- Sales recording and analytics
+- Expense tracking and reporting
+- Employee management and authentication
+- CSV export and PDF reporting helpers
+- Role-based routes and basic validation middleware
+
+## Tech Stack
+
+- Backend: Node.js, Express
+- Database: MongoDB (Mongoose)
+- Frontend: Vite, React
+- Deployment: Vercel (frontend) / any Node host (backend)
+
+## Repository Structure
+
+- `backend/` — Express server, routes, controllers, models, middleware
+- `frontend/` — React app (Vite), components, pages, assets
+- `api/` — (optional) serverless endpoints if present
+- `README.md`, `.env.example`, `.gitignore`, `LICENSE`, `CONTRIBUTING.md`
+
+## Getting Started (Local)
+
+Prerequisites:
+
+- Node.js (16+ recommended)
+- npm or yarn
+- MongoDB URI (Atlas or local)
+
+1. Clone the repo
+
+```bash
+git clone <your-repo-url>.git
+cd petrol-bunk-management-system
+```
+
+2. Backend
+
+```bash
+cd backend
+npm install
+cp ../.env.example .env
+# edit .env to add real values
+npm run dev
+```
+
+Default backend server listens on `PORT` from `.env` (e.g. `5000`).
+
+3. Frontend
+
+```bash
+cd ../frontend
+npm install
+cp ../.env.example .env
+# edit VITE_API_URL if needed
+npm run dev
+```
+
+The frontend runs on Vite default port (`5173`) — open `http://localhost:5173`.
+
+## Environment Variables
+
+Add these values to `.env` (see `.env.example`):
+
+- `MONGO_URI` — MongoDB connection string
+- `JWT_SECRET` — secret for signing JWTs
+- `PORT` — backend port
+- `VITE_API_URL` — frontend API base url
+
+## API Endpoints
+
+Routes are defined in `backend/routes`. Main route groups:
+
+- `/api/auth` — authentication (login/register)
+- `/api/employees` — employee CRUD
+- `/api/expenses` — expense CRUD
+- `/api/inventory` — inventory management
+- `/api/sales` — sales recording and analytics
+- `/api/reports` — aggregated reports and exports
+
+Open the files under `backend/routes` and `backend/controllers` for exact endpoints and payload schemas.
+
+## Deployment
+
+Frontend (recommended): Deploy the `frontend` directory to Vercel (select Vite preset) or Netlify.
+
+Backend: Deploy the `backend` directory to any Node host (Render, Heroku, Railway, or Vercel serverless functions). Ensure environment variables are configured in the host dashboard.
+
+CI/CD: Add a GitHub Action to run lint/tests and deploy. Example steps:
+
+- Checkout
+- Install dependencies
+- Run tests (if any)
+- Deploy frontend to Vercel (via Vercel Git integration) or build and publish to static host
+- Deploy backend via container/host provider or push to Heroku/Render
+
+## Screenshots
+
+Add screenshots to `frontend/src/assets/` and reference them here for a better project README.
+
+## Contributing
+
+See `CONTRIBUTING.md` for guidelines on issues, branches, and pull requests.
+
+## License
+
+This project is released under the MIT License — see `LICENSE`.
+
+## Next steps / Suggestions
+
+- Add example Postman collection or OpenAPI spec for the API.
+- Add tests and GitHub Actions workflow for CI.
+- Add Dockerfile(s) to containerize backend and frontend for consistent deployment.
 <div align="center">
 
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
@@ -13,9 +132,9 @@
 
 </div>
 
-<h1>Petrol Bunk Management System ⛽</h1>
+<h1>Maa Shanti Filling Station ⛽</h1>
 
-A full-stack web application for managing petrol bunk operations — covering inventory, sales, employees, expenses, and reports — built with the MERN stack, featuring **Skeleton Loading** for a premium user experience, and deployed on Vercel.
+A full-stack web application for managing a filling station — covering inventory, sales, employees, expenses, and reports — built with the MERN stack, featuring **Skeleton Loading** for a premium user experience, and deployed on Vercel.
 
 <div align="center">
 

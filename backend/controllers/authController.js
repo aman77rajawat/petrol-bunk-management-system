@@ -4,6 +4,8 @@ import jwt from "jsonwebtoken";
 
 export const login = async (req, res) => {
   try {
+    console.log('Login request headers:', req.headers);
+    console.log('Login request body:', req.body);
     const { username, password } = req.body;
     if (!username || !password) {
       return res.status(400).json({

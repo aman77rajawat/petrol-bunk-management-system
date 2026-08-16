@@ -24,6 +24,8 @@ export async function connectDB() {
     cached.conn = await cached.promise;
     return cached.conn;
   } catch (err) {
+    // Log the connection error for cloud deployments (shows in Vercel logs)
+    console.error("MongoDB connection error:", err && (err.message || err));
     // reset cache so next request retries instead of reusing failed promise
     cached.promise = null;
     cached.conn = null;
