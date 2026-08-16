@@ -487,6 +487,3 @@ petrol-bunk-management-system/
 
 ---
 
-## 👥 Authors
-
-- **Darshan Gowda G S** - [GitHub](https://github.com/darshan-gowdaa)
