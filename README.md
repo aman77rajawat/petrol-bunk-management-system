@@ -128,7 +128,7 @@ This project is released under the MIT License — see `LICENSE`.
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-[![GitHub stars](https://img.shields.io/github/stars/darshan-gowdaa/petrol-bunk-management-system)](https://github.com/darshan-gowdaa/petrol-bunk-management-system/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/aman77rajawat/petrol-bunk-management-system)](https://github.com/aman77rajawat/petrol-bunk-management-system/stargazers)
 
 </div>
 
@@ -140,7 +140,7 @@ A full-stack web application for managing a filling station — covering invento
 
 ### 🌐 Live Demo
 
-**[https://petrol-bunk-management-system-alpha.vercel.app/](https://petrol-bunk-management-system-alpha.vercel.app/)**
+**[https://greenbite-arj.vercel.app/](https://greenbite-arj.vercel.app/)**
 
 > **Test Credentials** — Username: `admin` &nbsp;|&nbsp; Password: `admin`
 >
@@ -304,7 +304,7 @@ A full-stack web application for managing a filling station — covering invento
 
 1. Clone the repository
 ```bash
-git clone https://github.com/darshan-gowdaa/petrol-bunk-management-system.git
+git clone https://github.com/aman77rajawat/petrol-bunk-management-system.git
 cd petrol-bunk-management-system
 ```
 
@@ -487,3 +487,6 @@ petrol-bunk-management-system/
 
 ---
 
+## 👥 Authors
+
+- **aman77rajawat** - [GitHub](https://github.com/aman77rajawat)
